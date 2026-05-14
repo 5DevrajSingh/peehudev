@@ -6,7 +6,7 @@ function Footer() {
         <div className="text-left max-w-xs">
           <div className="footer-widget footer-about-widget px-4">
             <h4 className="footer-title text-2xl font-bold ">Contact Us</h4>
-            <p classNameName="mb-4 font-bold"> Bizupon Co. Ltd.</p>
+            <p className="mb-4 font-bold"> Bizupon Co. Ltd.</p>
             <p>3-1, CHIGASAKI CHUO TSUZUKI - KU,YOKOHAMA 〒 224-0032 JAPAN</p>
             <div className="footer-address">
               <ul>

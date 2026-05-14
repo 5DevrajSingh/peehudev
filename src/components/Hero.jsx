@@ -1,51 +1,55 @@
-import React from "react";
+import React, { useEffect } from "react";
 import hero from "../assets/hero_img.webp";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import { useEffect } from "react";
+
 function Hero() {
   useEffect(() => {
     AOS.init({
       duration: 1200,
-      once: false,
+      once: true,
     });
-
-    const handleScroll = () => {
-      AOS.refresh(); // 👈 scroll pe re-trigger
-    };
-
-    window.addEventListener("scroll", handleScroll);
-
-    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   return (
     <section
-      className="relative w-full h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center"
+      className="relative w-full min-h-screen bg-cover bg-center bg-no-repeat flex items-center justify-center"
       style={{ backgroundImage: `url(${hero})` }}
     >
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-black/50"></div>
+      {/* Dark Overlay */}
+      <div className="absolute inset-0 bg-black/60"></div>
 
-      {/* Content Centered */}
+      {/* Hero Content */}
       <div
-        className="relative z-10 text-center text-white px-4 max-w-3xl"
-        data-aos="zoom-in"
-        data-aos-anchor-placement="top-bottom"
-        data-aos-offset="200"
-        data-aos-duration="1600"
+        className="relative z-10 text-center text-white px-5 max-w-4xl"
+        data-aos="fade-up"
       >
-        <h1 className="text-4xl md:text-6xl font-bold leading-tight">
-          Find Your Dream Car
-        </h1>
-
-        <p className="mt-4 text-lg md:text-xl">
-          Best deals on new and used cars
+        {/* Small Tag */}
+        <p className="text-green-400 font-semibold tracking-widest uppercase mb-3 text-sm md:text-base">
+          Premium Car Marketplace
         </p>
 
-        <button className="mt-6 px-6 py-3 bg-green-500 hover:bg-green-900 rounded-lg">
-          Explore Now
-        </button>
+        {/* Heading */}
+        <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold leading-tight">
+          Find Your <span className="text-green-400">Dream Car</span>
+        </h1>
+
+        {/* Description */}
+        <p className="mt-5 text-base sm:text-lg md:text-xl text-gray-200 leading-relaxed">
+          Discover the best collection of new and used luxury cars
+          with unbeatable prices and trusted dealers.
+        </p>
+
+        {/* Buttons */}
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <button className="px-7 py-3 bg-green-500 hover:bg-green-700 transition-all duration-300 rounded-lg font-semibold shadow-lg w-full sm:w-auto">
+            Explore Cars
+          </button>
+
+          <button className="px-7 py-3 border border-white hover:bg-white hover:text-black transition-all duration-300 rounded-lg font-semibold w-full sm:w-auto">
+            Learn More
+          </button>
+        </div>
       </div>
     </section>
   );

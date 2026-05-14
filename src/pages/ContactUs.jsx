@@ -304,26 +304,6 @@ function ContactUs() {
       </div>
     </section>
 
-    /*
-    <div classNameName="w-full bg-white  flex-col justify-between items-center text-center gap-14 lg:px-20 px-5 lg:py-20 py-16">
-      <div
-        classNameName="w-full text-center flex flex-col items-center px-5"
-        data-aos="zoom-in"
-        data-aos-duration="1200"
-      >
-        <div classNameName="w-auto px-5 h-10 bg-amber-200 flex items-center justify-center rounded-lg  text-xl">
-          <p classNameName="text-gray-600 font-bold">Our Contact</p>
-        </div>
-        <p classNameName="text-4xl text-black font-bold max-w-2xl">
-          Resources and insights
-        </p>
-
-        <p classNameName="text-gray-500 font-bold py-5 max-w-2xl">
-          The latest industry news, interviews, technologies, and resources
-        </p>
-      </div>
-    </div>
-    */
   );
 }
 
